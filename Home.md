@@ -1,0 +1,31 @@
+# SomeThings Network wiki!
+Open source IoT network and framework...
+
+
+## About ST Network 
+The ST Network is the part of the 'ST system' that defines how the information data is managed.
+
+The definition of 'data channels' and 'binds' provide customizable net topologies that could change in real time.
+
+The ST Network al is used for interchange data and control messages between 'ST Nodes' and 'ST Server'.
+
+
+> [SomeThings Node](https://github.com/unlevel-team/ST.Node)
+> [SomeThings Server](https://github.com/unlevel-team/ST.Server)
+
+
+## How to
+
+1. Only sometimes... update required NodeJS modules 
+ `npm update`
+
+ `npm update --production` for production environments... 
+
+
+
+
+### How to dev...
+
+1. `npm run toES5` for transpile the ES6 code at `/lib` into ES5 at `/lib_es5`
+
+
