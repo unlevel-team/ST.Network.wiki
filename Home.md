@@ -38,7 +38,7 @@ The ST Network also is used for interchange data and control messages between 'S
 ### COM messages 
 Definition of protocol messages.
 
-[ST Network DC Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKS2RaWnhqZWRtTEU)
+[ST Network DC Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKQzhfS2p1bVNxcFU)
 
 [ST Network Bind Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKTHJoUEZxX3hzZ28)
 
