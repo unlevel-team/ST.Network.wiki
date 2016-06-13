@@ -32,7 +32,7 @@ The ST Network also is used for interchange data and control messages between 'S
 
 ## Logic diagrams
 
-[ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKSG8wLUQyZVd0bjg)
+[ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKLU12QTZvanZLUWM)
 
 
 ### COM messages 
