@@ -43,3 +43,6 @@ Definition of protocol messages.
 [ST Network Bind Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKTHJoUEZxX3hzZ28)
 
 
+## References
+
+[Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
