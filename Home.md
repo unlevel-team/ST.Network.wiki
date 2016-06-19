@@ -45,4 +45,7 @@ Definition of protocol messages.
 
 ## References
 
-[Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
+* [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
+
+* [universal Linux package (snapcraft.io)](http://snapcraft.io)
+
