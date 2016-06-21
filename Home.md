@@ -49,3 +49,4 @@ Definition of protocol messages.
 
 * [universal Linux package (snapcraft.io)](http://snapcraft.io)
 
+* [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
