@@ -47,6 +47,10 @@ Definition of protocol messages.
 
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
+* [socket.io-p2p](https://github.com/socketio/socket.io-p2p)
+
+* [Freedom for node](https://github.com/freedomjs/freedom-for-node)
+
 * [universal Linux package (snapcraft.io)](http://snapcraft.io)
 
 * [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
