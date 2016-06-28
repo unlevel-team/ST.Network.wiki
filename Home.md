@@ -30,9 +30,12 @@ The ST Network also is used for interchange data and control messages between 'S
 1. `npm run toES5` for transpile the ES6 code at `/lib` into ES5 at `/lib_es5`
 
 
-## Logic diagrams
+## Documents
+* [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
 
-[ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKLU12QTZvanZLUWM)
+### Logic diagrams
+
+* [ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKLU12QTZvanZLUWM)
 
 
 ### COM messages 
