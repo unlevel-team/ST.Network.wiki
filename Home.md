@@ -10,10 +10,10 @@ The definition of 'data channels' and 'binds' provide customizable net topologie
 The ST Network also is used for interchange data and control messages between 'ST Nodes' and 'ST Server'.
 
 
-> [SomeThings Node](https://github.com/unlevel-team/ST.Node)
+> [SomeThings Node](https://github.com/unlevel-team/ST.Node) [(wiki)](https://github.com/unlevel-team/ST.Node/wiki)
 > 
-> [SomeThings Server](https://github.com/unlevel-team/ST.Server)
-
+> [SomeThings Server](https://github.com/unlevel-team/ST.Server) [(wiki)](https://github.com/unlevel-team/ST.Server/wiki)
+ 
 
 ## How to
 
