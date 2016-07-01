@@ -29,6 +29,8 @@ The ST Network also is used for interchange data and control messages between 'S
 
 1. `npm run toES5` for transpile the ES6 code at `/lib` into ES5 at `/lib_es5`
 
+2. `npm run jsDocs` for generate code documentation into `/jsdoc_out`
+
 
 ## Documents
 * [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
