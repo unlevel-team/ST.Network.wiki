@@ -3,11 +3,11 @@ Open source IoT network and framework...
 
 
 ## About ST Network 
-The ST Network is the part of the 'ST system' that defines how the information data is managed.
+The 'ST Network' is the part of the 'ST system' that defines how the information data is managed.
 
 The definition of 'data channels' and 'binds' provide customizable net topologies that could change in real time.
 
-The ST Network also is used for interchange data and control messages between 'ST Nodes' and 'ST Server'.
+The 'ST Network' also is used for interchange data and control messages between 'ST Nodes' and 'ST Server'.
 
 
 > [SomeThings Node](https://github.com/unlevel-team/ST.Node) [(wiki)](https://github.com/unlevel-team/ST.Node/wiki)
