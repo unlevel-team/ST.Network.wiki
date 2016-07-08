@@ -62,3 +62,4 @@ Definition of protocol messages.
 
 * [Disruption Tolerant Networking. Reliable Solar System Internet Connection (www.nasa.gov)](http://www.nasa.gov/content/dtn)
 
+* [Device democracy - IBM IoT concept (ibm.com)](http://www-935.ibm.com/services/us/gbs/thoughtleadership/internetofthings/)
