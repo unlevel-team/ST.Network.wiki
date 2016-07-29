@@ -17,7 +17,10 @@ The 'ST Network' also is used for interchange data and control messages between 
 
 ## How to
 
-1. Only sometimes... update required NodeJS modules 
+1. Install required NodeJS modules 
+ `npm install`
+
+2. Only sometimes... update required NodeJS modules 
  `npm update`
 
  `npm update --production` for production environments... 
@@ -52,6 +55,8 @@ Definition of protocol messages.
 
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
+* [MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. (mqtt.org)] (http://mqtt.org/)
+
 * [socket.io-p2p](https://github.com/socketio/socket.io-p2p)
 
 * [Freedom for node](https://github.com/freedomjs/freedom-for-node)
@@ -63,3 +68,5 @@ Definition of protocol messages.
 * [Disruption Tolerant Networking. Reliable Solar System Internet Connection (www.nasa.gov)](http://www.nasa.gov/content/dtn)
 
 * [Device democracy - IBM IoT concept (ibm.com)](http://www-935.ibm.com/services/us/gbs/thoughtleadership/internetofthings/)
+
+
