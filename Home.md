@@ -63,8 +63,7 @@ Definition of protocol messages.
 
 * [Disruption Tolerant Networking. Reliable Solar System Internet Connection (www.nasa.gov)](http://www.nasa.gov/content/dtn)
 
-* [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
-
+* [​COMMUNICATION PATTERNS FOR THE INTERNET OF THINGS (software.intel.com)](https://software.intel.com/en-us/articles/communication-patterns-for-the-internet-of-things)
 
 ## Related projects
 
@@ -74,3 +73,4 @@ Definition of protocol messages.
 
 * [Device democracy - IBM IoT concept (ibm.com)](http://www-935.ibm.com/services/us/gbs/thoughtleadership/internetofthings/)
 
+* [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
