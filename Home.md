@@ -63,10 +63,10 @@ Definition of protocol messages.
 
 * [Disruption Tolerant Networking. Reliable Solar System Internet Connection (www.nasa.gov)](http://www.nasa.gov/content/dtn)
 
+* [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
+
 
 ## Related projects
-
-* [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
 
 * [socket.io-p2p](https://github.com/socketio/socket.io-p2p)
 
