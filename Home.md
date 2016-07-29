@@ -55,20 +55,22 @@ Definition of protocol messages.
 
 ## References
 
+* [MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. (mqtt.org)] (http://mqtt.org/)
+
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
-* [MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. (mqtt.org)] (http://mqtt.org/)
+* [universal Linux package (snapcraft.io)](http://snapcraft.io)
+
+* [Disruption Tolerant Networking. Reliable Solar System Internet Connection (www.nasa.gov)](http://www.nasa.gov/content/dtn)
+
+
+## Related projects
+
+* [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
 
 * [socket.io-p2p](https://github.com/socketio/socket.io-p2p)
 
 * [Freedom for node](https://github.com/freedomjs/freedom-for-node)
 
-* [universal Linux package (snapcraft.io)](http://snapcraft.io)
-
-* [A visual tool for wiring the Internet of Things http://nodered.org (github.com)](https://github.com/node-red/node-red)
-
-* [Disruption Tolerant Networking. Reliable Solar System Internet Connection (www.nasa.gov)](http://www.nasa.gov/content/dtn)
-
 * [Device democracy - IBM IoT concept (ibm.com)](http://www-935.ibm.com/services/us/gbs/thoughtleadership/internetofthings/)
-
 
