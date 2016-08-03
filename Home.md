@@ -55,7 +55,9 @@ Definition of protocol messages.
 
 ## References
 
-* [MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. (mqtt.org)] (http://mqtt.org/)
+* [MQTT is a machine-to-machine (M2M)/"Internet of Things" connectivity protocol. (mqtt.org)](http://mqtt.org/)
+
+* [RFC 7252 Constrained Application Protocol (CoAP)](http://coap.technology/)
 
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
