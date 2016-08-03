@@ -59,6 +59,8 @@ Definition of protocol messages.
 
 * [RFC 7252 Constrained Application Protocol (CoAP)](http://coap.technology/)
 
+* [STOMP - The Simple Text Oriented Messaging Protocol](http://stomp.github.io/implementations.html)
+
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
 * [universal Linux package (snapcraft.io)](http://snapcraft.io)
