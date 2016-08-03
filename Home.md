@@ -65,6 +65,12 @@ Definition of protocol messages.
 
 * [DDS - The Proven Data Connectivity Standard for the Internet of Things](http://portals.omg.org/dds/)
 
+* [LLAP](http://openmicros.org/index.php/articles/85-llap-lightweight-local-automation-protocol/297-llap-reference)
+
+* [OMA LightweightM2M](http://technical.openmobilealliance.org/Technical/technical-information/release-program/current-releases/oma-lightweightm2m-v1-0)
+
+* [SSI - Simple Sensor Interface protocol](https://en.wikipedia.org/wiki/Simple_Sensor_Interface_protocol)
+
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
 * [universal Linux package (snapcraft.io)](http://snapcraft.io)
