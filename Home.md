@@ -63,6 +63,8 @@ Definition of protocol messages.
 
 * [AMQP - Advanced Message Queuing Protocol](http://www.amqp.org/)
 
+* [DDS - The Proven Data Connectivity Standard for the Internet of Things](http://portals.omg.org/dds/)
+
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
 * [universal Linux package (snapcraft.io)](http://snapcraft.io)
