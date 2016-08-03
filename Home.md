@@ -71,6 +71,8 @@ Definition of protocol messages.
 
 * [SSI - Simple Sensor Interface protocol](https://en.wikipedia.org/wiki/Simple_Sensor_Interface_protocol)
 
+* [Websocket](http://websocket.org/)
+
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
 * [universal Linux package (snapcraft.io)](http://snapcraft.io)
