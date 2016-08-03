@@ -71,6 +71,8 @@ Definition of protocol messages.
 
 * [SSI - Simple Sensor Interface protocol](https://en.wikipedia.org/wiki/Simple_Sensor_Interface_protocol)
 
+* [P2413 - Standard for an Architectural Framework for the Internet of Things (IoT)](https://standards.ieee.org/develop/project/2413.html)
+
 * [Websocket](http://websocket.org/)
 
 * [X.509 - Digital certificates (cryptography)](https://en.wikipedia.org/wiki/X.509)
