@@ -61,6 +61,8 @@ Definition of protocol messages.
 
 * [STOMP - The Simple Text Oriented Messaging Protocol](http://stomp.github.io/implementations.html)
 
+* [AMQP - Advanced Message Queuing Protocol](http://www.amqp.org/)
+
 * [Elastic Network Interfaces (ENI) (docs.aws.amazon.com)](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/using-eni.html)
 
 * [universal Linux package (snapcraft.io)](http://snapcraft.io)
