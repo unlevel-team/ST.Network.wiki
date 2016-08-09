@@ -38,7 +38,13 @@ The 'ST Network' also is used for interchange data and control messages between 
 
 
 ## Documents
-* [SomeThings documents (bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
+
+* [SomeThings documents](http://unlevelteam.esy.es/st-docs/dev-docs/)  [(repo at bitbucket.org)](https://bitbucket.org/unlevel/st-documents)
+
+* [SomeThings Network documents](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Network/jsdoc_out/index.html) 
+
+
+
 
 ### Logic diagrams
 
