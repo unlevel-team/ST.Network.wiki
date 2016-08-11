@@ -48,15 +48,15 @@ The 'ST Network' also is used for interchange data and control messages between 
 
 ### Logic diagrams
 
-* [ST Network class diagram](https://drive.google.com/open?id=0B1HZESdjmulKLU12QTZvanZLUWM)
+* [ST Network class diagram](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Network/ST_Network_ClassDiagram.PNG)
 
 
 ### COM messages 
 Definition of protocol messages.
 
-[ST Network DC Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKQzhfS2p1bVNxcFU)
+[ST Network DC Control sequence diagram](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Network/Network_DC_Control_SeqDiagram.PNG)
 
-[ST Network Bind Control sequence diagram](https://drive.google.com/open?id=0B1HZESdjmulKTHJoUEZxX3hzZ28)
+[ST Network Bind Control sequence diagram](http://unlevelteam.esy.es/st-docs/dev-docs/ST.Network/Network_Bind_Control_SeqDiagram.PNG)
 
 
 ## References
